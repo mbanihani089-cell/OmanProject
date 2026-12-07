@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this replication package."
+title: "Replication package for: Government Spending and Stock Market Development in Oman: The Moderating Role of Private-Sector Credit Allocation"
+type: software
+authors:
+  - family-names: "Bani Hani"
+    given-names: "Mohammad"
+    affiliation: "Independent Researcher, Amman, Jordan"
+    email: "mbanihani089@gmail.com"
+    orcid: "https://orcid.org/0009-0000-6943-1253"
+version: "1.0.0"
+date-released: "2026-12-04"
+license: MIT
+keywords:
+  - Oman
+  - government spending
+  - stock market development
+  - private credit
+  - moderation
+  - ARDL
+  - threshold regression
+  - SHAP
