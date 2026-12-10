@@ -19,7 +19,7 @@ Correspondence on the paper: dr.saedadnan@gmail.com and ayman@uob.edu.om
 
 The dataset and the code in this repository were compiled and written by Mohammad Bani Hani, who is the contact for all questions about the data and the replication: mbanihani089@gmail.com
 
-Version 1.0 of this package is archived on Zenodo: https://doi.org/10.5281/zenodo.25024672
+This package is archived on Zenodo. To cite all versions, use https://doi.org/10.5281/zenodo.25024671 (always resolves to the latest release). Version 1.1, cited in the paper, is https://doi.org/10.5281/zenodo.25029678.
 
 ## Overview
 
@@ -111,7 +111,7 @@ Numbers in the text that do not appear in a table (for example the Johnson-Neyma
 
 ## Citation
 
-When you use the data or code, please cite this replication package (Bani Hani, 2026, https://doi.org/10.5281/zenodo.25024672) and the paper by Al Shehab, Al-Batayneh, Bani Hani and Mustafa. `CITATION.cff` holds both entries in machine-readable form.
+When you use the data or code, please cite this replication package (Bani Hani, 2026, https://doi.org/10.5281/zenodo.25029678) and the paper by Al Shehab, Al-Batayneh, Bani Hani and Mustafa. `CITATION.cff` holds both entries in machine-readable form.
 
 ## License
 
