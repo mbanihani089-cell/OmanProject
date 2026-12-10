@@ -1,9 +1,25 @@
 # Replication package
 
+[![DOI](https://zenodo.org/badge/github/1487643931.svg)](https://doi.org/10.5281/zenodo.25024671)
+
 **Government Spending and Stock Market Development in Oman: The Moderating Role of Private-Sector Credit Allocation**
 
-Mohammad Bani Hani, Independent Researcher, Amman, Jordan
-Email: mbanihani089@gmail.com · ORCID: [0009-0000-6943-1253](https://orcid.org/0009-0000-6943-1253)
+**Paper authors**
+
+Ayman Al Shehab<sup>1</sup>, Rafat Al-Batayneh<sup>2</sup>, Mohammad Bani Hani<sup>3</sup> and Saed Adnan Mustafa<sup>4</sup>
+
+1. College of Business, University of Buraimi, Al Buraimi, Oman (ayman@uob.edu.om)
+2. College of Business, University of Buraimi, Al Buraimi, Oman (Rafat.m@uob.edu.om)
+3. Independent Researcher, Amman, Jordan (mbanihani089@gmail.com, ORCID [0009-0000-6943-1253](https://orcid.org/0009-0000-6943-1253))
+4. College of Business, University of Buraimi, Al Buraimi, Oman (dr.saedadnan@gmail.com)
+
+Correspondence on the paper: dr.saedadnan@gmail.com and ayman@uob.edu.om
+
+**Data and code**
+
+The dataset and the code in this repository were compiled and written by Mohammad Bani Hani, who is the contact for all questions about the data and the replication: mbanihani089@gmail.com
+
+Version 1.0 of this package is archived on Zenodo: https://doi.org/10.5281/zenodo.25024672
 
 ## Overview
 
@@ -11,7 +27,7 @@ This repository contains the data and Python code that reproduce every estimate,
 
 ## Data availability statement
 
-All data are public. The author compiled them into a single annual dataset, `data/Oman_dataset_full_1990_2025.xlsx`, which is included in this repository. The workbook documents, for every variable, the source, the series code where one exists, the coverage and any value that was constructed or checked by hand (sheets `Sources`, `Verification`, `Flags` and `Notes`). `data/CODEBOOK.md` lists the variables used in the paper.
+All data are public. Mohammad Bani Hani compiled them into a single annual dataset, `data/Oman_dataset_full_1990_2025.xlsx`, which is included in this repository. The workbook documents, for every variable, the source, the series code where one exists, the coverage and any value that was constructed or checked by hand (sheets `Sources`, `Verification`, `Flags` and `Notes`). `data/CODEBOOK.md` lists the variables used in the paper.
 
 | Source | Variables | Access |
 |---|---|---|
@@ -95,7 +111,7 @@ Numbers in the text that do not appear in a table (for example the Johnson-Neyma
 
 ## Citation
 
-Please cite the paper and this repository (see `CITATION.cff`).
+When you use the data or code, please cite this replication package (Bani Hani, 2026, https://doi.org/10.5281/zenodo.25024672) and the paper by Al Shehab, Al-Batayneh, Bani Hani and Mustafa. `CITATION.cff` holds both entries in machine-readable form.
 
 ## License
 

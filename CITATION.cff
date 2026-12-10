@@ -9,6 +9,7 @@ authors:
     email: "mbanihani089@gmail.com"
     orcid: "https://orcid.org/0009-0000-6943-1253"
 version: "1.0.0"
+doi: "10.5281/zenodo.25024672"
 date-released: "2026-12-04"
 license: MIT
 keywords:
@@ -20,3 +21,26 @@ keywords:
   - ARDL
   - threshold regression
   - SHAP
+references:
+  - type: article
+    title: "Government Spending and Stock Market Development in Oman: The Moderating Role of Private-Sector Credit Allocation"
+    authors:
+      - family-names: "Al Shehab"
+        given-names: "Ayman"
+        affiliation: "College of Business, University of Buraimi, Al Buraimi, Oman"
+        email: "ayman@uob.edu.om"
+      - family-names: "Al-Batayneh"
+        given-names: "Rafat"
+        affiliation: "College of Business, University of Buraimi, Al Buraimi, Oman"
+        email: "Rafat.m@uob.edu.om"
+      - family-names: "Bani Hani"
+        given-names: "Mohammad"
+        affiliation: "Independent Researcher, Amman, Jordan"
+        email: "mbanihani089@gmail.com"
+        orcid: "https://orcid.org/0009-0000-6943-1253"
+      - family-names: "Mustafa"
+        given-names: "Saed Adnan"
+        affiliation: "College of Business, University of Buraimi, Al Buraimi, Oman"
+        email: "dr.saedadnan@gmail.com"
+    year: 2026
+
